@@ -1,0 +1,29 @@
+{
+     "name": "Notes App Development",
+     "image": "mcr.microsoft.com/devcontainers/universal:2",
+     "features": {
+       "ghcr.io/devcontainers/features/dotnet:2": {
+         "version": "8.0"
+       },
+       "ghcr.io/devcontainers/features/node:1": {
+         "version": "18"
+       },
+       "ghcr.io/devcontainers/features/azure-cli:1": {}
+     },
+     "customizations": {
+       "vscode": {
+         "extensions": [
+           "ms-dotnettools.csharp",
+           "Vue.volar",
+           "ms-vscode.vscode-typescript-next"
+         ]
+       }
+     },
+     "postCreateCommand": "echo 'Development environment ready!'",
+     "forwardPorts": [5000, 7001, 5173],
+     "portsAttributes": {
+       "5000": {"label": "Backend HTTP"},
+       "7001": {"label": "Backend HTTPS"},  
+       "5173": {"label": "Frontend"}
+     }
+   }
